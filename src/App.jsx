@@ -9,6 +9,8 @@ import ToastStack from './components/admin/ToastStack'
 import Home from './pages/Home'
 import Blog from './pages/Blog'
 import SingleBlog from './pages/SingleBlog'
+import LegalPage from './pages/LegalPage'
+import { privacyPolicy, refundPolicy } from './data/legal'
 import AdminLogin from './pages/admin/AdminLogin'
 import AdminDashboard from './pages/admin/AdminDashboard'
 import AdminBlogs from './pages/admin/AdminBlogs'
@@ -53,6 +55,8 @@ export default function App() {
               <Route path="/" element={<Home />} />
               <Route path="/blog" element={<Blog />} />
               <Route path="/blog/:slug" element={<SingleBlog />} />
+              <Route path={privacyPolicy.path} element={<LegalPage policy={privacyPolicy} />} />
+              <Route path={refundPolicy.path} element={<LegalPage policy={refundPolicy} />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Route>
           </Routes>

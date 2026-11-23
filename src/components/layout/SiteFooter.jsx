@@ -1,6 +1,8 @@
 import { FaFacebookF, FaGooglePlusG, FaLinkedinIn, FaInstagram, FaPinterestP } from 'react-icons/fa'
 import { FaXTwitter } from 'react-icons/fa6'
+import { Link } from 'react-router-dom'
 import { contactInfo } from '../../data/content'
+import { privacyPolicy, refundPolicy } from '../../data/legal'
 import { Container, Row, Col } from '../Grid'
 import ColorLines from './ColorLines'
 
@@ -43,6 +45,11 @@ export default function SiteFooter() {
               <p className="company-about fadeIn">
                 &copy; 2026 ZYLOOP AI. AI automation software for WhatsApp, CRM, and enterprise workflows. Coimbatore, India.
               </p>
+              <nav className="footer-legal-links" aria-label="Legal">
+                <Link to={privacyPolicy.path}>Privacy Policy</Link>
+                <span aria-hidden="true">|</span>
+                <Link to={refundPolicy.path}>Cancellation &amp; Refund Policy</Link>
+              </nav>
             </Col>
           </Row>
         </Container>

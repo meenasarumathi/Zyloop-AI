@@ -867,3 +867,138 @@ textarea {
     height: auto;
   }
 }
+
+/* ===================================
+   Legal pages (Privacy / Refund)
+   =================================== */
+.legal-page {
+  background: #f4f7fb;
+  min-height: 100vh;
+}
+
+.legal-hero {
+  padding: 72px 0 28px;
+  text-align: center;
+}
+
+.legal-hero-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(28px, 6vw, 56px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--brand-ink, #0b1220);
+  margin: 0;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+.legal-effective {
+  margin: 14px 0 0;
+  color: var(--brand-muted, #334155);
+  font-size: 15px;
+}
+
+.legal-body {
+  padding: 12px 0 90px !important;
+  overflow: visible !important;
+}
+
+.legal-card {
+  max-width: 880px;
+  margin: 0 auto;
+  background: var(--brand-surface, #fff);
+  border: 1px solid var(--brand-line, #e2e8f0);
+  border-radius: 16px;
+  padding: 44px 48px;
+  box-shadow: 0 10px 30px rgba(11, 18, 32, 0.05);
+  color: var(--brand-body, #1e293b);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.legal-intro {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.legal-section {
+  margin-top: 32px;
+}
+
+.legal-section h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--brand-ink, #0b1220);
+  margin: 0 0 12px;
+  text-transform: none;
+}
+
+.legal-num {
+  color: var(--brand-blue, #3b5bff);
+}
+
+.legal-section p {
+  margin: 0 0 12px;
+}
+
+.legal-section ul {
+  list-style: disc;
+  padding-left: 22px;
+  margin: 0 0 12px;
+}
+
+.legal-section li {
+  margin-bottom: 8px;
+}
+
+.legal-section li::marker {
+  color: var(--brand-blue, #3b5bff);
+}
+
+.legal-contact-link {
+  color: var(--brand-blue, #3b5bff);
+  font-weight: 600;
+}
+
+.footer-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  justify-content: flex-end;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.footer-legal-links a {
+  color: inherit;
+  opacity: 0.85;
+}
+
+.footer-legal-links a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+@media (max-width: 991px) {
+  .footer-legal-links {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .legal-hero {
+    padding: 48px 0 20px;
+  }
+
+  .legal-card {
+    padding: 28px 20px;
+    border-radius: 12px;
+    font-size: 15px;
+  }
+
+  .legal-section h2 {
+    font-size: 19px;
+  }
+}
